@@ -15,7 +15,7 @@ PROMO = [
     (4, "Elie Saab风", "media-generation-wedding-brand-eliesaab-0-87f88706-6ebc-41ce-a67b-6381dc78d294.webp"),
     (5, "Oscar de la Renta风", "media-generation-wedding-brand-oscar-0-3ce3c706-bc9d-4ccf-a25f-34b61a4d1ff5.webp"),
     (6, "Dior风", "media-generation-wedding-brand-dior-0-411921cb-6935-40a6-aed5-6e189917f51e.webp"),
-    (7, "Chanel风", "media-generation-wedding-brand-chanel-0-0a2870c0-7956-4a64-b8eb-47a51fcf609d.webp"),
+    (7, "Chanel风", "media-generation-wedding-brand-chanel-v2.webp"),
     (8, "Valentino风", "media-generation-wedding-brand-valentino-0-9c351665-823a-4a79-a201-804626030fe6.webp"),
     (9, "Zuhair Murad风", "media-generation-wedding-brand-zuhair-0-77ea1c0f-4887-4be6-8bf3-8a833985231a.webp"),
 ]
